@@ -25,7 +25,7 @@
 │   └── storage/              # Obsidian 文件存储逻辑
 ├── browser_data/             # 持久化的浏览器会话（Cookie、本地存储）- Git 忽略
 ├── Clippings/                # 生成的 Markdown 文件输出目录 - Git 忽略
-├── Images/                  # 下载的图片存储目录 - Git 忽略
+├── Attachment/             # 下载的图片存储目录 - Git 忽略
 ├── login.py                  # 辅助脚本，用于登录并保存浏览器会话
 ├── links.txt                 # 输入文件，包含待抓取的链接（每行一个）
 ├── Extract_Links.bat         # 扫描当前目录下所有文件的链接
@@ -43,7 +43,7 @@
 - **`clipper/storage/`**：负责文件的写入、文件名过滤和 YAML 前置属性（Frontmatter）的生成。
 - **`browser_data/`**：由 `login.py` 创建的持久化浏览器上下文，用于保存 Cookie 和登录状态，避免每次都需要手动登录。
 - **`Clippings/`**：输出目录，存放抓取成功后生成的 Markdown 笔记文件。
-- **`Images/`**：输出目录，存放所有自动下载的本地图片（Markdown 文件中通过相对路径引用此目录）。
+- **`Attachment/`**：输出目录，存放所有自动下载的本地图片（Markdown 文件中通过相对路径引用此目录）。
 
 ## 🚀 安装指南
 
@@ -84,12 +84,12 @@ python -m clipper.main
 
 ## 📁 输出目录
 
-抓取完成后，所有的笔记都会保存在根目录自动创建的 `Clippings` 文件夹中，图片则保存在同级的 `Images` 文件夹中：
+抓取完成后，所有的笔记都会保存在根目录自动创建的 `Clippings` 文件夹中，图片则保存在同级的 `Attachment` 文件夹中：
 ```text
 Clippings/
 ├── 某篇文章真实标题.md
 ├── 另一篇同名文章_1.md
-Images/
+Attachment/
 ├── a1b2c3d4e5.png
 └── f6g7h8i9j0.webp
 ```

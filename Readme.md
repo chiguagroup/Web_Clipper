@@ -25,7 +25,7 @@ A powerful, modular web clipper built with Python and Playwright. It extracts we
 │   └── storage/              # Obsidian file saving logic
 ├── browser_data/             # Persisted browser session (cookies, local storage) - IGNORED by Git
 ├── Clippings/                # Output folder for generated Markdown files - IGNORED by Git
-├── Images/                  # Output folder for downloaded images - IGNORED by Git
+├── Attachment/             # Output folder for downloaded images - IGNORED by Git
 ├── login.py                  # Helper script to log in and save browser session
 ├── links.txt                 # Input file containing URLs to clip (one per line)
 ├── Extract_Links.bat         # Scans current directory for URLs
@@ -88,7 +88,7 @@ Your clipped files will be saved in the `Clippings` folder:
 Clippings/
 ├── Article Title.md
 ├── Another Article_1.md
-Images/
+Attachment/
 ├── a1b2c3d4e5.png
 └── f6g7h8i9j0.webp
 ```

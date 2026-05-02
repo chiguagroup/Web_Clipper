@@ -29,7 +29,7 @@ class Pipeline:
         md = self.processors.get('md', lambda x: x)(html)
 
         if 'images' in self.processors:
-            md = await self.processors['images'](md, url, self.storage.attach, page)
+            md = await self.processors['images'](md, url, self.storage.attach)
 
         meta_js = '''() => {
             const getMeta = (name, property) => {
