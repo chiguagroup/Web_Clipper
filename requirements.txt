@@ -1,0 +1,6 @@
+playwright
+trafilatura
+readability-lxml
+markdownify
+aiohttp
+playwright-stealth
