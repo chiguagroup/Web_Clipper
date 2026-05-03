@@ -54,7 +54,7 @@
    ```
 3. 安装 Playwright 所需的浏览器内核：
    ```bash
-   playwright install
+   python -m playwright install chromium
    ```
 
 ## 📖 使用方法

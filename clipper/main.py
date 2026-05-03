@@ -35,7 +35,7 @@ async def main():
             "md": to_markdown,
             "images": process_images
         },
-        storage=ObsidianStorage("Clippings", "Images")
+        storage=ObsidianStorage("Clippings", "Attachment")
     )
 
     async with BrowserManager() as context_manager:

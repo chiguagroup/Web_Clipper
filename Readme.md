@@ -54,7 +54,7 @@ A powerful, modular web clipper built with Python and Playwright. It extracts we
    ```
 3. Install the Playwright Chromium browser:
    ```bash
-   playwright install
+   python -m playwright install chromium
    ```
 
 ## 📖 Usage
